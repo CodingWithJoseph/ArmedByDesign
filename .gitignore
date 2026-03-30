@@ -1,0 +1,65 @@
+# ----------------------
+# PyCharm / JetBrains
+# ----------------------
+.idea/
+*.iml
+out/
+
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# ----------------------
+# Jupyter / Data Science
+# ----------------------
+.ipynb_checkpoints/
+
+# ----------------------
+# Logs & temp files
+# ----------------------
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# ----------------------
+# Build / packaging
+# ----------------------
+build/
+dist/
+*.egg-info/
+
+# ----------------------
+# Data files (KEEP your dataset)
+# ----------------------
+# Ignore raw/large/intermediate files but KEEP final dataset
+
+data/raw/
+data/intermediate/
+data/tmp/
+
+# Allow final cleaned dataset(s)
+!data/final/
+!data/final/**
+
+# Optional: allow specific file types if needed
+#!data/**/*.csv
+#!data/**/*.parquet
+
+# ----------------------
+# Visualization outputs (optional)
+# ----------------------
+figures/
+outputs/
+
+# If you WANT to keep figures, comment above and use:
+#!figures/
+#!outputs/
